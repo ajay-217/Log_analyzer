@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="mb-4">Analytics Dashboard</h2>
+
+<!-- METRICS -->
+<div class="row mb-4">
+    <div class="col-md-4">
+        <div class="card hcl-card text-center">
+            <h6>Total Requests</h6>
+            <h3 id="totalRequests">-</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card hcl-card text-center">
+            <h6>Total Errors</h6>
+            <h3 id="totalErrors">-</h3>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card hcl-card text-center">
+            <h6>System Status</h6>
+            <h3 id="impactArea">-</h3>
+        </div>
+    </div>
+</div>
+
+<!-- TOP IPS -->
+<div class="row mb-4">
+    <div class="col-md-12">
+        <div class="card hcl-card">
+            <h6>Top IP Addresses Generating Errors</h6>
+            <ul id="topIps">
+                <li>Loading...</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- SUMMARY -->
+<div class="card hcl-card mb-4">
+    <h5>Executive Summary</h5>
+    <p id="dashboardSummary">Loading insights...</p>
+</div>
+
+<!-- CHARTS -->
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card hcl-card">
+            <img src="/static/images/error_distribution.png" class="img-fluid">
+            <p class="text-muted mt-2">
+                Frequency of HTTP error responses.
+            </p>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="card hcl-card">
+            <img src="/static/images/severity_breakdown.png" class="img-fluid">
+            <p class="text-muted mt-2">
+                Client vs Server error comparison.
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="text-end mt-4">
+    <a href="/analyzer" class="btn btn-primary">
+        Analyze Another Log File
+    </a>
+</div>
+
+{% endblock %}

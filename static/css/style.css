@@ -1,0 +1,154 @@
+body {
+    background-color: #f5f7fa;
+}
+
+.hcl-navbar {
+    background-color: #0b1f3a;
+}
+
+.hcl-footer {
+    background-color: #0b1f3a;
+    color: #fff;
+    padding: 15px;
+}
+
+.hcl-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.hcl-card:hover {
+    transform: translateY(-5px);
+}
+.hcl-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.bg-light {
+    background-color: #eef2f7 !important;
+}
+
+h1, h2 {
+    color: #0b1f3a;
+}
+.hcl-button:hover {
+    background-color: #0056b3;
+}
+/* Fade-in animation */
+.fade-in {
+    animation: fadeInUp 0.6s ease-in-out both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slight elevation on hover (already professional) */
+.hcl-card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.hcl-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Section spacing */
+section {
+    margin-bottom: 3rem;
+}
+.section-title {
+    border-bottom: 2px solid #0b1f3a;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+body {
+    background-color: #f5f7fb;
+}
+
+.hcl-card {
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h2, h5 {
+    color: #0b1f3a;
+}
+body {
+    background-color: #f5f7fb;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* DASHBOARD CARDS */
+.hcl-card {
+    border-radius: 12px;
+    padding: 22px;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #ffffff;
+    border: 1px solid rgba(11, 31, 58, 0.15);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Titles */
+.hcl-card h6 {
+    color: #4b5563;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* Card Numbers */
+.hcl-card h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0b1f3a;
+}
+
+/* Dashboard Headings */
+h2, h5 {
+    color: #0b1f3a;
+}
+
+/* Top IP list */
+#topIps {
+    list-style: none;
+    padding-left: 0;
+}
+
+#topIps li {
+    padding: 6px 0;
+    border-bottom: 1px solid #e5e7eb;
+    font-weight: 500;
+}
+/* Fade-in animation */
+.fade-in {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

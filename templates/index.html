@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- HERO -->
+<div class="p-5 mb-5 text-center bg-light rounded fade-in">
+    <h1 class="fw-bold">HCL Log Intelligence Portal</h1>
+    <p class="lead mt-3">
+        Turning complex server logs into clear, actionable insights
+        for IT operations, security teams, and business stakeholders.
+    </p>
+    <a href="/analyzer" class="btn btn-primary btn-lg mt-3">
+        Analyze Logs
+    </a>
+</div>
+
+<!-- WHY THIS MATTERS -->
+<div class="mb-5">
+    <h2 class="mb-4">Why Log Intelligence Matters</h2>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card hcl-card">
+                <h5>Operational Stability</h5>
+                <p>
+                    Identify system failures, application errors, and performance
+                    bottlenecks before they impact users.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card hcl-card">
+                <h5>Security Awareness</h5>
+                <p>
+                    Detect abnormal error patterns, repeated access failures,
+                    and suspicious IP behavior.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card hcl-card">
+                <h5>Business Insight</h5>
+                <p>
+                    Convert technical data into insights that management teams
+                    can understand and act upon.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- PLATFORM OVERVIEW -->
+<div class="p-4 mb-5 bg-white rounded shadow-sm">
+    <h2>Platform Overview</h2>
+    <p class="mt-3">
+        The HCL Log Intelligence Portal is designed to analyze large-scale
+        server logs securely and efficiently. It supports IT teams by
+        highlighting error trends, identifying high-risk IP addresses,
+        and generating visual insights for faster decision-making.
+    </p>
+</div>
+
+<!-- SECURITY -->
+<div class="mb-5">
+    <h2>Security & Reliability</h2>
+    <ul class="mt-3">
+        <li>API key-based access control for protected endpoints</li>
+        <li>Strict validation of uploaded log files</li>
+        <li>Graceful handling of corrupted or malformed entries</li>
+        <li>Execution and audit logs for traceability</li>
+    </ul>
+</div>
+
+<!-- ROADMAP -->
+<div class="p-4 bg-light rounded">
+    <h2>Product Roadmap</h2>
+    <p class="mt-2">
+        The current implementation lays the foundation for advanced
+        enterprise capabilities, including:
+    </p>
+    <ul>
+        <li>Role-based access control (RBAC)</li>
+        <li>AI-assisted human-readable log explanations</li>
+        <li>Real-time log streaming and monitoring</li>
+        <li>Client-specific dashboards and reports</li>
+        <li>Advanced security anomaly detection</li>
+    </ul>
+</div>
+
+{% endblock %}
